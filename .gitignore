@@ -1,0 +1,6 @@
+*.log
+*.profile
+*.docx
+result.html
+__pycache__/
+*.pyc
